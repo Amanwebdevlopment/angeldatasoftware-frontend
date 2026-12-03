@@ -1,0 +1,54 @@
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.dash-stats span {
+  display: block;
+  color: #6b7280;
+  font-size: 0.78rem;
+  margin-bottom: 0.35rem;
+}
+
+.dash-stats strong {
+  font-size: 1.35rem;
+}
+
+.dash-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.dash-shortcut {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 0.85rem;
+  background: #fafafa;
+}
+
+.dash-shortcut:hover {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.dash-shortcut svg {
+  color: #2563eb;
+  margin-top: 0.1rem;
+}
+
+.dash-shortcut strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.dash-shortcut small {
+  color: #6b7280;
+  font-size: 0.75rem;
+}
